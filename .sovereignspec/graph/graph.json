@@ -1,0 +1,68 @@
+{
+  "nodes": [
+    {
+      "id": "spec-blog-knowledge-base",
+      "type": "Specification",
+      "label": "blog-knowledge-base",
+      "properties": {
+        "title": "Sovereign Knowledge Engine",
+        "version": "1.0.0",
+        "status": "validated"
+      }
+    },
+    {
+      "id": "doc-specification",
+      "type": "Document",
+      "label": "Specification Document",
+      "properties": {
+        "path": ".sovereignspec/docs/blog-knowledge-base/specification.md"
+      }
+    },
+    {
+      "id": "doc-architecture",
+      "type": "Document",
+      "label": "Architecture Document",
+      "properties": {
+        "path": ".sovereignspec/docs/blog-knowledge-base/architecture.md"
+      }
+    },
+    {
+      "id": "doc-developer-guide",
+      "type": "Document",
+      "label": "Developer Guide",
+      "properties": {
+        "path": ".sovereignspec/docs/blog-knowledge-base/developer-guide.md"
+      }
+    },
+    {
+      "id": "doc-readme",
+      "type": "Document",
+      "label": "README",
+      "properties": {
+        "path": "README.md"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "spec-blog-knowledge-base",
+      "target": "doc-specification",
+      "type": "GENERATES"
+    },
+    {
+      "source": "spec-blog-knowledge-base",
+      "target": "doc-architecture",
+      "type": "GENERATES"
+    },
+    {
+      "source": "spec-blog-knowledge-base",
+      "target": "doc-developer-guide",
+      "type": "GENERATES"
+    },
+    {
+      "source": "spec-blog-knowledge-base",
+      "target": "doc-readme",
+      "type": "GENERATES"
+    }
+  ]
+}

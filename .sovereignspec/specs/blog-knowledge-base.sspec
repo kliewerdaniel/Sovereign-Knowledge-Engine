@@ -1,0 +1,182 @@
+id: blog-knowledge-base
+title: Sovereign Knowledge Engine
+version: 1.0.0
+status: validated
+purpose: >
+  Build a local-first sovereign knowledge system that ingests markdown documents,
+  constructs a multi-layer knowledge graph, generates vector embeddings,
+  performs agentic reasoning, and continuously expands its understanding through
+  human interaction. Chat is one interface among many. The graph is the primary
+  artifact.
+
+requirements:
+  - System must ingest markdown documents from configurable sources
+  - System must preserve all source documents unchanged
+  - System must generate semantic chunks from documents
+  - System must generate embeddings locally
+  - System must extract entities, concepts, claims, and narratives from text
+  - System must construct graph relationships between extracted knowledge
+  - System must maintain temporal relationships and citation lineage
+  - System must support graph traversal, vector retrieval, and hybrid retrieval
+  - System must support agentic reasoning loops
+  - System must support autonomous question generation and reverse chatbot workflows
+  - System must support contradiction detection and claim validation
+  - System must support concept evolution tracking and narrative discovery
+  - System must support insight synthesis
+  - System must support graph enrichment from user interactions
+  - System must function without external AI services
+
+constraints:
+  - No mandatory cloud dependencies
+  - Local inference by default
+  - Local embeddings by default
+  - Portable storage formats required
+  - Exportable graph structures and vector collections
+  - Reproducible builds required
+  - Owner controlled data lifecycle
+  - All reasoning must remain explainable and auditable
+
+acceptance_criteria:
+  - Given markdown documents, system can ingest and chunk them
+  - Given ingested documents, system generates embeddings, entities, and relationships
+  - Given a query, system returns results via graph, vector, or hybrid retrieval
+  - Given knowledge gaps, system generates questions for the owner
+  - Given owner answers, system enriches the knowledge graph
+  - Given contradictory information, system detects and reports contradictions
+  - Given no external AI services, system operates fully locally
+
+architecture_notes: >
+  The system uses a multi-layer knowledge architecture with canonical (markdown),
+  derived (embeddings, entities, relationships), generated (insights, reasoning chains),
+  and validated (promoted) knowledge layers. Memory architecture includes canonical
+  store (markdown), graph store (JSON), vector store (ChromaDB), metadata store (SQLite),
+  and reasoning store (markdown and JSON). Interfaces include chat, reverse chat,
+  graph explorer, timeline explorer, narrative explorer, and knowledge gap dashboard.
+
+data_models:
+  - name: Document
+    fields:
+      - name: path
+        type: string
+        description: File path to the canonical markdown source
+      - name: content
+        type: text
+        description: Original markdown content
+      - name: metadata
+        type: object
+        description: Frontmatter metadata
+  - name: Chunk
+    fields:
+      - name: document_id
+        type: string
+        description: Reference to source document
+      - name: content
+        type: text
+        description: Semantic chunk of document text
+      - name: embedding
+        type: vector
+        description: Vector embedding of chunk
+  - name: Entity
+    fields:
+      - name: name
+        type: string
+        description: Entity name
+      - name: type
+        type: string
+        description: Entity type (person, organization, technology, etc.)
+  - name: Claim
+    fields:
+      - name: statement
+        type: string
+        description: Claim statement
+      - name: source
+        type: string
+        description: Source document reference
+      - name: confidence
+        type: float
+        description: Confidence score
+  - name: Concept
+    fields:
+      - name: name
+        type: string
+        description: Concept name
+      - name: abstraction_level
+        type: integer
+        description: Level of abstraction
+  - name: Narrative
+    fields:
+      - name: title
+        type: string
+        description: Narrative title
+      - name: events
+        type: list
+        description: Ordered list of events in narrative
+
+graph_schema:
+  node_types:
+    - document
+    - chunk
+    - entity
+    - concept
+    - claim
+    - insight
+    - narrative
+    - abstraction
+    - question
+    - answer
+  edge_types:
+    - references
+    - supports
+    - contradicts
+    - extends
+    - derives_from
+    - evolves_into
+    - related_to
+    - contains
+    - created_by
+    - answers
+    - validates
+    - depends_on
+    - influences
+
+reasoning_capabilities:
+  - graph_rag
+  - multi_hop_reasoning
+  - temporal_reasoning
+  - contradiction_detection
+  - claim_validation
+  - synthesis
+  - analogical_reasoning
+  - narrative_reasoning
+
+interfaces:
+  - chat_interface
+  - reverse_chat_interface
+  - graph_explorer
+  - timeline_explorer
+  - narrative_explorer
+  - knowledge_gap_dashboard
+  - agent_workbench
+
+test_cases:
+  - id: ingest-markdown
+    description: Given a valid markdown file, when the ingest pipeline processes the file, then document is stored, chunks are generated, entities and concepts are extracted
+  - id: hybrid-retrieval
+    description: Given ingested documents in the knowledge base, when a query is issued against graph and vector stores, then results are returned from both retrieval methods
+  - id: reverse-chatbot
+    description: Given sparse graph regions, when the system identifies knowledge gaps, then questions are generated for the owner
+  - id: contradiction-detection
+    description: Given two claims that contradict each other, when the contradiction detection pipeline runs, then a contradiction report is generated with source citations
+  - id: offline-operation
+    description: Given no network connectivity, when any system operation is performed, then system functions fully without external API calls
+
+tags:
+  - sovereignspec
+  - graphrag
+  - sovereign-ai
+  - local-llm
+  - knowledge-graph
+  - agentic-rag
+  - memory-system
+  - reasoning-engine
+  - markdown-first

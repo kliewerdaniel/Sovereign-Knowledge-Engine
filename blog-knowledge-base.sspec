@@ -1,0 +1,251 @@
+id: sovereign-blog-knowledge-engine
+
+title: Sovereign Knowledge Engine
+
+version: 3.0.0
+
+status: draft
+
+philosophy: >
+Knowledge belongs to the owner of the knowledge. The system shall maintain
+sovereignty over data, embeddings, graphs, models, reasoning, and storage.
+Markdown files are canonical truth. All derived representations are generated
+from and traceable back to canonical sources.
+
+purpose: >
+Build a local-first sovereign knowledge system that ingests markdown documents,
+constructs a multi-layer knowledge graph, generates vector embeddings,
+performs agentic reasoning, and continuously expands its understanding through
+human interaction. Chat is one interface among many. The graph is the primary
+artifact.
+
+core_principles:
+
+* local_first
+* sovereign_ownership
+* markdown_is_canonical
+* graph_is_memory
+* agents_are_tools
+* reproducible_reasoning
+* explainable_retrieval
+* human_readable
+* machine_readable
+* continuous_knowledge_acquisition
+
+knowledge_layers:
+
+canonical_knowledge:
+description: >
+Original markdown documents, specifications, blog posts, notes,
+transcripts, and source material.
+
+derived_knowledge:
+description: >
+Embeddings, entities, concepts, relationships, summaries,
+abstractions, timelines, narratives, and graph structures.
+
+generated_knowledge:
+description: >
+Insights, hypotheses, synthesized conclusions, reasoning chains,
+contradiction reports, and agent-produced artifacts.
+
+validated_knowledge:
+description: >
+Generated knowledge accepted by the owner and promoted into the
+canonical knowledge layer.
+
+requirements:
+
+* ingest markdown documents from configurable sources
+* preserve all source documents unchanged
+* generate semantic chunks
+* generate embeddings locally
+* extract entities
+* extract concepts
+* extract claims
+* extract narratives
+* construct graph relationships
+* maintain temporal relationships
+* maintain citation lineage
+* support graph traversal
+* support vector retrieval
+* support hybrid graph retrieval
+* support agentic reasoning loops
+* support autonomous question generation
+* support contradiction detection
+* support claim validation
+* support concept evolution tracking
+* support narrative discovery
+* support insight synthesis
+* support reverse chatbot workflows
+* support graph enrichment from user interactions
+
+reverse_chatbot:
+
+purpose: >
+The system identifies knowledge gaps and asks questions of the owner.
+Responses become candidate knowledge for graph enrichment.
+
+workflow:
+
+- identify_sparse_graph_regions
+- identify_missing_relationships
+- identify_unresolved_claims
+- generate_questions
+- collect_answers
+- create_candidate_nodes
+- create_candidate_edges
+- request_validation
+- update_graph
+
+agentic_harness:
+
+capabilities:
+
+- graph_search
+- vector_search
+- citation_lookup
+- timeline_analysis
+- contradiction_analysis
+- clustering
+- entity_resolution
+- relationship_discovery
+- summarization
+- source_validation
+- concept_mapping
+- narrative_extraction
+- graph_expansion
+
+execution_model:
+
+- retrieve
+- analyze
+- reason
+- validate
+- synthesize
+- persist
+
+graph_schema:
+
+node_types:
+
+- document
+- chunk
+- entity
+- concept
+- claim
+- insight
+- narrative
+- abstraction
+- question
+- answer
+- project
+- specification
+- task
+- person
+- organization
+- technology
+
+edge_types:
+
+- references
+- supports
+- contradicts
+- extends
+- derives_from
+- inspired_by
+- evolves_into
+- related_to
+- contains
+- explains
+- created_by
+- answers
+- validates
+- disproves
+- depends_on
+- belongs_to
+- influences
+
+reasoning_capabilities:
+
+* graph_rag
+* multi_hop_reasoning
+* temporal_reasoning
+* contradiction_detection
+* claim_validation
+* synthesis
+* analogical_reasoning
+* narrative_reasoning
+* specification_reasoning
+* project_reasoning
+
+memory_architecture:
+
+canonical_store:
+format: markdown
+
+graph_store:
+format: json_graph
+
+vector_store:
+format: chromadb
+
+metadata_store:
+format: sqlite
+
+reasoning_store:
+format: markdown_and_json
+
+sovereignty_requirements:
+
+* no mandatory cloud dependencies
+* local inference by default
+* local embeddings by default
+* portable storage formats
+* exportable graph structures
+* exportable vector collections
+* reproducible builds
+* owner controlled data lifecycle
+
+interfaces:
+
+* chat_interface
+* reverse_chat_interface
+* graph_explorer
+* timeline_explorer
+* narrative_explorer
+* specification_explorer
+* knowledge_gap_dashboard
+* agent_workbench
+
+future_integration:
+
+target_system: OMNIBOT
+
+role: >
+This project serves as a sovereign memory and reasoning subsystem
+capable of becoming a component within a larger autonomous
+orchestration framework.
+
+success_criteria:
+
+* graph becomes primary knowledge representation
+* every generated insight is traceable to sources
+* agent can discover knowledge gaps autonomously
+* agent can expand graph through interaction
+* owner retains complete control of knowledge
+* system functions without external AI services
+* all reasoning remains explainable and auditable
+
+tags:
+
+* sovereignspec
+* graphrag
+* sovereign-ai
+* local-llm
+* knowledge-graph
+* agentic-rag
+* omnibot
+* memory-system
+* reasoning-engine
+* markdown-first
