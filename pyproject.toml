@@ -1,0 +1,21 @@
+[project]
+name = "blog-knowledge-base"
+version = "0.1.0"
+description = "Local-first sovereign knowledge engine that ingests markdown, builds knowledge graphs, generates embeddings, and performs agentic reasoning."
+authors = [{ name = "Daniel Kliewer" }]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=0.6.0",
+    "networkx>=3.4",
+    "httpx>=0.28",
+    "pyyaml>=6.0",
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.scripts]
+blog-knowledge = "src.main:cli"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

@@ -1,7 +1,7 @@
 id: blog-knowledge-base
 title: Sovereign Knowledge Engine
 version: 1.0.0
-status: validated
+status: implemented
 purpose: >
   Build a local-first sovereign knowledge system that ingests markdown documents,
   constructs a multi-layer knowledge graph, generates vector embeddings,
